@@ -1,9 +1,6 @@
 # Hello, welcome to my GitHub 👋
 
 I'm Mark Vinícius Alves, a professional focused on Engineering.
-
-My purpose is to let a positive impact into the world, and I do that daily by delivering software solutions and being a good father, son and team member. I believe that everything cooperates for the great.
-
 ---
 
 ## Technologies and Tools
