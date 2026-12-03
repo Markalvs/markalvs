@@ -2,6 +2,8 @@
 
 I'm Mark Vinícius Alves, a professional focused on Engineering.
 
+My purpose is to let a positive impact into the world, and being a good son and team member. I believe that everything cooperates for the great. 
+
 ---
 
 ## Technologies and Tools
