@@ -2,7 +2,7 @@
 
 I'm Mark Vinícius Alves, a professional focused on Engineering.
 
-I'm developing skills in Python, SQL, data processing and transformation, automation, databases, with a focus on building reliable data solutions and applying technology to solve real-world problems.
+My purpose is to let a positive impact into the world, and I do that daily by delivering software solutions and being a good father, son and team member. I believe that everything cooperates for the great.
 
 ---
 
